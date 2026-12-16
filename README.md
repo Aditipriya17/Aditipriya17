@@ -1,10 +1,8 @@
 # Aditi Priya
 
-**Java backend engineer moving into GenAI engineering | M.Tech CSE (AI & ML), 2025–2027**
+**Java backend developer exploring GenAI**
 
-I have 3 years of experience as a Java developer and am completing an M.Tech in AI and ML. I'm interested in building reliable LLM applications: retrieval that can be measured, answers that cite their sources, and backends that hold up in production.
-
-**Looking for:** a 2027 internship or full-time role as a GenAI, LLM application or Java + AI engineer in India.
+I'm interested in building reliable LLM applications: retrieval that can be measured, answers that cite their sources, and backends that hold up in production.
 
 ## Projects
 
