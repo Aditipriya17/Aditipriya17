@@ -21,4 +21,4 @@ I'm interested in building reliable LLM applications: retrieval that can be meas
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/aditi-priya17/) · [aditipriya7237@gmail.com](mailto:aditipriya7237@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aditi-priya17/) · [aditipriya@myyahoo.com](mailto:aditipriya@myyahoo.com)
